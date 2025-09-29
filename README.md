@@ -141,6 +141,9 @@ Once the setup is complete, start the application with this command:
 python finndy_india.py
 ```
 
+---
+
+
 ## 10.  Future Improvements 💡
 - Fundamental Data Ratios: Integrate yfinance to pull and display key financial metrics (P/E, P/B, ROE, Debt-to-Equity) for stocks.
 
