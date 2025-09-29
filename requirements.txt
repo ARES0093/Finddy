@@ -1,0 +1,8 @@
+gradio>=4.29
+yfinance
+pandas
+plotly
+python-dotenv
+requests
+textblob
+wikipedia
